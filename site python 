@@ -1,0 +1,16 @@
+from flask import Flask, request
+
+app = Flask('ISC')
+
+
+
+@app.route('/')
+def bonsoir():
+       return '<h1>BONSOIR je taime Paul syldanie !</h1>'
+    
+@app.route('/bonsoir')    
+def bonjour_param():
+       nom = request . arg . get('nom' , 'je t aime')
+       return '<h1>BONSOIR Paul syldanie ' +nom + '!!!!<\h1>'
+       
+app.run()      
